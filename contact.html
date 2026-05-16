@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get a Free Quote | Tri-State Grill Cleaning — Cincinnati, NKY &amp; Dayton</title>
+  <meta name="description" content="Get a free grill cleaning quote from Tri-State Grill Cleaning. Serving Cincinnati, Northern Kentucky, and Dayton. Fill out our quick form or call (657) 831-4276.">
+  <link rel="icon" type="image/png" href="images/logo-blue.png">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity .5s ease, transform .5s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .alert {
+      padding: 14px 20px;
+      border-radius: var(--radius-md);
+      font-size: .93rem;
+      margin-bottom: 20px;
+      display: none;
+    }
+    .alert-success { background: #EAF3DE; color: #3B6D11; border: 1px solid #97C459; }
+    .alert-error { background: #FCEBEB; color: #A32D2D; border: 1px solid #F09595; }
+    .check-label {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-family: var(--font-body); font-size: .95rem;
+      color: var(--charcoal); cursor: pointer; line-height: 1.4;
+    }
+    .check-label input[type="checkbox"] {
+      width: 18px; height: 18px; min-width: 18px;
+      accent-color: var(--burg); cursor: pointer; margin-top: 1px;
+    }
+    details summary { list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html">
+      <img src="images/logo-white.png" alt="Tri-State Grill Cleaning" class="nav-logo">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+16578314276" class="nav-phone">&#9742; (657) 831-4276</a>
+      <a href="contact.html" class="btn btn-primary" style="padding:10px 22px;font-size:.85rem;">Get a Quote</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <span class="eyebrow" style="color:rgba(255,255,255,0.5);">Free Quote</span>
+    <h1>Let&apos;s Get Your Grill Clean</h1>
+    <p>Fill out the short form below and we&apos;ll follow up within 24 hours. No commitment, no pressure.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="grid-2" style="align-items:flex-start; gap:64px;">
+
+      <!-- Form -->
+      <div class="fade-in">
+        <div class="form-wrap">
+          <div class="alert alert-success" id="form-success">
+            &#10003;&nbsp; <strong>Quote request sent!</strong> We&apos;ll follow up within 24 hours. Prefer faster? Call or text us at <a href="tel:+16578314276" style="color:inherit; font-weight:600;">(657) 831-4276</a>.
+          </div>
+          <div class="alert alert-error" id="form-error">
+            Something went wrong. Please try again or call us directly at <a href="tel:+16578314276" style="color:inherit; font-weight:600;">(657) 831-4276</a>.
+          </div>
+
+          <form id="quote-form" novalidate>
+
+            <!-- Name + Phone -->
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" required placeholder="John">
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" required placeholder="Smith">
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="(513) 555-0100">
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com">
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="zip">ZIP Code *</label>
+                <input type="text" id="zip" name="zip" required placeholder="45233" maxlength="10">
+              </div>
+              <div class="form-group">
+                <label for="bestTime">Best Time to Reach You</label>
+                <select id="bestTime" name="bestTime">
+                  <option value="">Select a time...</option>
+                  <option value="Morning (8am–12pm)">Morning (8am–12pm)</option>
+                  <option value="Afternoon (12pm–5pm)">Afternoon (12pm–5pm)</option>
+                  <option value="Evening (5pm–8pm)">Evening (5pm–8pm)</option>
+                  <option value="Anytime">Anytime</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Services — checkboxes -->
+            <div class="form-group">
+              <label>What service(s) are you interested in? * <span style="font-weight:400;font-size:.8rem;color:var(--muted);">Select all that apply</span></label>
+              <div style="display:flex;flex-direction:column;gap:10px;margin-top:6px;">
+                <label class="check-label"><input type="checkbox" name="services" value="Gas BBQ Grill Cleaning"> Gas BBQ Grill Cleaning</label>
+                <label class="check-label"><input type="checkbox" name="services" value="Smoker Cleaning"> Smoker Cleaning</label>
+                <label class="check-label"><input type="checkbox" name="services" value="BBQ Grill Inspection and/or Repair"> BBQ Grill Inspection and/or Repair</label>
+                <label class="check-label"><input type="checkbox" name="services" value="New Grill Installation or Design"> New Grill Installation or Design</label>
+                <label class="check-label" style="color:var(--burg);font-weight:500;"><input type="checkbox" name="services" value="🚨 Annual Membership *Limited Time Offer"> 🚨 Annual Membership — Limited Time Offer</label>
+              </div>
+            </div>
+
+            <!-- Grill make/model -->
+            <div class="form-group">
+              <label for="grillModel">Grill Make &amp; Model <span style="font-weight:400;font-size:.8rem;color:var(--muted);">If inquiring about cleaning or repair</span></label>
+              <input type="text" id="grillModel" name="grillModel" placeholder="e.g. Weber Genesis II, DCS 36&quot;, Napoleon Prestige 500">
+              <p style="font-size:.8rem;color:var(--muted);margin-top:4px;">Have a photo? Text it to us at <a href="sms:+16578314276" style="color:var(--navy);">(657) 831-4276</a> after submitting.</p>
+            </div>
+
+            <!-- How did you hear + Referred by -->
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="source">How did you hear about us?</label>
+                <select id="source" name="source">
+                  <option value="">Select an option...</option>
+                  <option value="Google">Google</option>
+                  <option value="Instagram">Instagram</option>
+                  <option value="Facebook">Facebook</option>
+                  <option value="All Decked Out">All Decked Out</option>
+                  <option value="Everything Cincy">Everything Cincy</option>
+                  <option value="Saw your crew around town">Saw your crew around town</option>
+                  <option value="A Friend Referral">A Friend / Referral</option>
+                  <option value="Repeat Customer">Repeat Customer</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="referredBy">Referred by <span style="font-weight:400;font-size:.8rem;color:var(--muted);">They&apos;ll get a thank you!</span></label>
+                <input type="text" id="referredBy" name="referredBy" placeholder="Name of person who referred you">
+              </div>
+            </div>
+
+            <!-- Promo code -->
+            <div class="form-group">
+              <label for="promoCode">Promo Code <span style="font-weight:400;font-size:.8rem;color:var(--muted);">Optional</span></label>
+              <input type="text" id="promoCode" name="promoCode" placeholder="e.g. MOTHERSDAY2026" style="text-transform:uppercase;" oninput="this.value=this.value.toUpperCase()">
+            </div>
+
+            <!-- Notes -->
+            <div class="form-group">
+              <label for="notes">Anything else we should know? <span style="font-weight:400;font-size:.8rem;color:var(--muted);">Optional</span></label>
+              <textarea id="notes" name="notes" placeholder="Grill condition, access notes, address, or anything else..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; font-size:1rem; padding:16px;">
+              Get a Free Quote &rarr;
+            </button>
+            <p class="form-note">We respond within 24 hours. Prefer to call? <a href="tel:+16578314276" style="color:var(--navy); font-weight:500;">(657) 831-4276</a></p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Contact info sidebar -->
+      <div class="fade-in" style="transition-delay:.15s;">
+        <span class="eyebrow">Contact Us Directly</span>
+        <h2 class="mb-24">We&apos;d Love to Hear From You</h2>
+        <p class="mb-40" style="color:var(--muted);">Prefer to skip the form? Call or text us directly. Jeff answers personally during business hours.</p>
+
+        <div style="display:flex; flex-direction:column; gap:20px; margin-bottom:40px;">
+          <a href="tel:+16578314276" style="display:flex; align-items:center; gap:16px; padding:20px 24px; border:1px solid var(--border); border-radius:var(--radius-md); transition: box-shadow .2s; text-decoration:none;" onmouseover="this.style.boxShadow='var(--shadow-md)'" onmouseout="this.style.boxShadow='none'">
+            <div style="width:44px; height:44px; background:var(--navy); border-radius:var(--radius-sm); display:flex; align-items:center; justify-content:center; color:var(--white); font-size:1.2rem; flex-shrink:0;">&#9742;</div>
+            <div>
+              <strong style="display:block; font-family:var(--font-head); font-size:.85rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:2px;">Call or Text</strong>
+              <span style="font-family:var(--font-head); font-size:1.15rem; font-weight:600; color:var(--navy);">(657) 831-4276</span>
+            </div>
+          </a>
+          <a href="mailto:jeff@cincygrillcleaning.com" style="display:flex; align-items:center; gap:16px; padding:20px 24px; border:1px solid var(--border); border-radius:var(--radius-md); transition: box-shadow .2s; text-decoration:none;" onmouseover="this.style.boxShadow='var(--shadow-md)'" onmouseout="this.style.boxShadow='none'">
+            <div style="width:44px; height:44px; background:var(--navy); border-radius:var(--radius-sm); display:flex; align-items:center; justify-content:center; color:var(--white); font-size:1.2rem; flex-shrink:0;">&#9993;</div>
+            <div>
+              <strong style="display:block; font-family:var(--font-head); font-size:.85rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:2px;">Email</strong>
+              <span style="font-family:var(--font-head); font-size:1rem; font-weight:600; color:var(--navy);">jeff@cincygrillcleaning.com</span>
+            </div>
+          </a>
+        </div>
+
+        <div style="background:var(--cream); border-radius:var(--radius-lg); padding:28px; border:1px solid var(--border);">
+          <h4 style="font-family:var(--font-head); font-size:1rem; color:var(--navy); margin-bottom:12px;">Service Area</h4>
+          <p style="color:var(--muted); font-size:.9rem; line-height:1.65; margin-bottom:16px;">We serve Greater Cincinnati, Northern Kentucky, and Dayton. Not sure if you&apos;re in our area? Just ask — we&apos;ll let you know.</p>
+          <div class="area-chips">
+            <span class="chip">Cincinnati</span>
+            <span class="chip">NKY</span>
+            <span class="chip">Dayton</span>
+          </div>
+        </div>
+
+        <div style="margin-top:24px; display:flex; gap:12px;">
+          <a href="https://www.facebook.com/Tristategrillcleaning/" target="_blank" rel="noopener" style="flex:1; text-align:center; padding:12px; border:1px solid var(--border); border-radius:var(--radius-md); font-family:var(--font-head); font-size:.82rem; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:var(--navy); transition:background .15s;" onmouseover="this.style.background='var(--cream)'" onmouseout="this.style.background=''">Facebook</a>
+          <a href="https://www.instagram.com/cincygrillcleaning/" target="_blank" rel="noopener" style="flex:1; text-align:center; padding:12px; border:1px solid var(--border); border-radius:var(--radius-md); font-family:var(--font-head); font-size:.82rem; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:var(--navy); transition:background .15s;" onmouseover="this.style.background='var(--cream)'" onmouseout="this.style.background=''">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo-white.png" alt="Tri-State Grill Cleaning" class="footer-logo">
+        <p class="footer-desc">Veteran-founded grill cleaning serving Cincinnati, Northern Kentucky, and Dayton since 2018.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Get a Quote</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <p>Gas Grill Cleaning</p>
+        <p>Charcoal Grill Cleaning</p>
+        <p>Smoker Cleaning</p>
+        <p>Flat Top Cleaning</p>
+        <p>Safety Inspection</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+16578314276">(657) 831-4276</a>
+        <a href="mailto:jeff@cincygrillcleaning.com">jeff@cincygrillcleaning.com</a>
+        <p>Cincinnati, OH 45233</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Tri-State Grill Cleaning. All rights reserved.</span>
+      <span class="footer-vet-badge">&#9733; Veteran-Founded &amp; Operated</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

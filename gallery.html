@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Before &amp; After | Tri-State Grill Cleaning</title>
+  <meta name="description" content="See the results. Before and after photos from Tri-State Grill Cleaning jobs across Greater Cincinnati, Northern Kentucky, and Dayton.">
+  <link rel="icon" type="image/png" href="images/logo-blue.png">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity .5s ease, transform .5s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .gallery-placeholder {
+      background: var(--cream);
+      border: 2px dashed rgba(26,48,85,0.15);
+      border-radius: var(--radius-md);
+      aspect-ratio: 4/3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: .85rem;
+      font-family: var(--font-head);
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .gallery-placeholder .ph-icon { font-size: 2rem; opacity: .4; }
+    .before-after {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .ba-label {
+      font-family: var(--font-head);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: 6px 10px;
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      border-radius: 4px;
+    }
+    .ba-before { background: var(--charcoal); color: var(--white); }
+    .ba-after { background: var(--burg); color: var(--white); }
+    .ba-wrap { position: relative; aspect-ratio: 1; }
+    .ba-wrap .gallery-placeholder { height: 100%; }
+  </style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html">
+      <img src="images/logo-white.png" alt="Tri-State Grill Cleaning" class="nav-logo">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+16578314276" class="nav-phone">&#9742; (657) 831-4276</a>
+      <a href="contact.html" class="btn btn-primary" style="padding:10px 22px;font-size:.85rem;">Get a Quote</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <span class="eyebrow" style="color:rgba(255,255,255,0.5);">The Work</span>
+    <h1>Before &amp; After</h1>
+    <p>Real jobs. Real results. Every photo is from an actual cleaning at a customer&apos;s home.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <div class="section-header fade-in">
+      <span class="eyebrow">Recent Jobs</span>
+      <h2>See the Difference</h2>
+      <p>Photos coming soon — follow us on Instagram for the latest before &amp; afters.</p>
+    </div>
+
+    <!-- Dynamic gallery — loads from Google Sheet via Apps Script endpoint -->
+    <div id="gallery-grid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(300px,1fr)); gap:24px;">
+      <!-- Loading state -->
+      <div class="gallery-placeholder" id="gallery-loading" style="grid-column:1/-1; aspect-ratio:auto; padding:48px; background:var(--cream);">
+        <span class="ph-icon">&#9203;</span>
+        <span>Loading photos...</span>
+      </div>
+    </div>
+
+    <!-- Empty state (shown if no photos yet) -->
+    <div id="gallery-empty" style="display:none; text-align:center; padding:48px; background:var(--cream); border-radius:var(--radius-lg); border:2px dashed rgba(26,48,85,0.15);">
+      <p style="font-size:2rem; margin-bottom:12px;">&#128247;</p>
+      <h3 class="mb-16">Photos Coming Soon</h3>
+      <p style="color:var(--muted); max-width:400px; margin:0 auto;">We're working on adding before &amp; after photos from recent jobs. Follow us on Instagram in the meantime.</p>
+    </div>
+
+    <!-- Instagram CTA -->
+    <div style="margin-top:64px; background:var(--cream); border-radius:var(--radius-lg); padding:40px; text-align:center; border:1px solid var(--border);" class="fade-in">
+      <p style="font-family:var(--font-head); font-size:.85rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:8px;">Follow Along</p>
+      <h3 class="mb-16">See More on Instagram</h3>
+      <p style="color:var(--muted); max-width:420px; margin:0 auto 24px;">We post before &amp; afters from recent jobs regularly. Follow <strong>@cincygrillcleaning</strong> to see the work.</p>
+      <a href="https://www.instagram.com/cincygrillcleaning/" target="_blank" rel="noopener" class="btn btn-outline-navy">&#128247;&nbsp; @cincygrillcleaning</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container fade-in">
+    <h2>Want Results Like These?</h2>
+    <p>Get a free quote and we&apos;ll take care of the rest.</p>
+    <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-outline">Get a Free Quote &rarr;</a>
+      <a href="tel:+16578314276" class="btn" style="background:rgba(255,255,255,0.15); color:var(--white); border-color:rgba(255,255,255,0.3);">&#9742; (657) 831-4276</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo-white.png" alt="Tri-State Grill Cleaning" class="footer-logo">
+        <p class="footer-desc">Veteran-founded grill cleaning serving Cincinnati, Northern Kentucky, and Dayton since 2018.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Get a Quote</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <p>Gas Grill Cleaning</p>
+        <p>Charcoal Grill Cleaning</p>
+        <p>Smoker Cleaning</p>
+        <p>Flat Top Cleaning</p>
+        <p>Safety Inspection</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+16578314276">(657) 831-4276</a>
+        <a href="mailto:jeff@cincygrillcleaning.com">jeff@cincygrillcleaning.com</a>
+        <p>Cincinnati, OH 45233</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Tri-State Grill Cleaning. All rights reserved.</span>
+      <span class="footer-vet-badge">&#9733; Veteran-Founded &amp; Operated</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+
+<script>
+// Replace this URL with your deployed gallery-auto-upload.js Web App URL
+const GALLERY_ENDPOINT = 'https://script.google.com/macros/s/AKfycbww5R8YzI7ylKcpBCFJivxkEDtlJkrkkNddLL1dLl-ONq6WjiRgXt0ydewY-4yofziK/exec';
+
+async function loadGallery() {
+  const grid    = document.getElementById('gallery-grid');
+  const loading = document.getElementById('gallery-loading');
+  const empty   = document.getElementById('gallery-empty');
+
+  try {
+    const res    = await fetch(GALLERY_ENDPOINT);
+    const photos = await res.json();
+
+    loading.style.display = 'none';
+
+    if (!photos.length) {
+      grid.style.display = 'none';
+      empty.style.display = 'block';
+      return;
+    }
+
+    grid.innerHTML = photos.map((p, i) => `
+      <div style="animation-delay:${i * 0.08}s" class="fade-in">
+        <div class="before-after">
+          <div class="ba-wrap">
+            <img src="${p.beforeUrl}" alt="Before grill cleaning — ${p.label}" loading="lazy"
+              style="width:100%; height:100%; object-fit:cover;"
+              onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>&#128293;</span><span>Before</span></div>'">
+            <span class="ba-label ba-before">Before</span>
+          </div>
+          <div class="ba-wrap">
+            <img src="${p.afterUrl}" alt="After grill cleaning — ${p.label}" loading="lazy"
+              style="width:100%; height:100%; object-fit:cover;"
+              onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\' style=\'background:var(--navy);color:rgba(255,255,255,0.5)\'><span class=\'ph-icon\'>&#10024;</span><span style=\'color:rgba(255,255,255,0.5)\'>After</span></div>'">
+            <span class="ba-label ba-after">After</span>
+          </div>
+        </div>
+        <p style="font-family:var(--font-head); font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); margin-top:10px; text-align:center;">${p.label}</p>
+      </div>
+    `).join('');
+
+    document.querySelectorAll('.fade-in').forEach(el => {
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => { if(e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }});
+      }, {threshold:0.1});
+      obs.observe(el);
+    });
+
+  } catch (err) {
+    loading.style.display = 'none';
+    grid.style.display = 'none';
+    empty.style.display = 'block';
+    console.error('Gallery load error:', err);
+  }
+}
+
+// Load gallery — endpoint is configured, fire it
+loadGallery();
+</script>
+</body>
+</html>
